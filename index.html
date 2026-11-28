@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172554"><meta name="description" content="SCI-MIND AI Class 11 and 12 learning app">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+<title>SCI-MIND AI</title>
+</head>
+<body>
+<header><div class="brand">🧠 SCI-MIND AI</div><div class="tag">Learn smart • Revise strong • Have fun</div></header>
+<nav>
+<button class="tab active" data-page="learn">Learn</button><button class="tab" data-page="exam">Board Exam</button>
+<button class="tab" data-page="tutor">AI Tutor</button><button class="tab" data-page="fun">Fun Break</button>
+</nav>
+<main>
+<section id="learn" class="page active">
+<div class="hero"><div><p class="eyebrow">YOUR PERSONAL STUDY COMPANION</p><h1>Make learning<br><span>make sense.</span></h1><p>Class 11 & 12 • CBSE / NCERT • English + हिन्दी</p></div><div class="orb">✦</div></div>
+<div class="controls"><label>Class<select id="classSelect"><option>Class 11</option><option>Class 12</option></select></label><label>Subject<select id="subjectSelect"></select></label></div>
+<div class="panel"><h2 id="subjectTitle">Choose a subject</h2><p class="muted">Choose a topic to open a quick learning card. Check your school's current CBSE syllabus before exam preparation.</p><div id="topics" class="topic-grid"></div></div>
+<div id="lesson" class="panel hidden"></div>
+</section>
+<section id="exam" class="page">
+<div class="section-head"><p class="eyebrow">EXAM PREPARATION</p><h1>Board Exam Master</h1><p class="muted">Practise answer writing and test your understanding.</p></div>
+<div class="cards">
+<div class="panel"><h3>✍️ Answer-writing guide</h3><p>For a 3-mark answer: write a clear definition or opening point, add two relevant explanations, and include a labelled diagram or example when useful.</p></div>
+<div class="panel"><h3>🧩 Competency practice</h3><p>Read the situation, identify the concept being tested, write the principle or formula, then justify your answer using the given information.</p></div>
+<div class="panel"><h3>⏱️ Revision routine</h3><p>Revise definitions and formulas, solve NCERT examples, practise mixed questions, then check mistakes and rewrite weak answers.</p></div>
+</div>
+<div class="panel"><h2>Quick quiz</h2><div id="quizQuestion"></div><div id="quizOptions"></div><p id="quizFeedback" class="feedback"></p><button id="nextQuiz" class="primary">Next question</button></div>
+<p class="small muted">Note: This starter edition includes practice templates, not a verified collection of official previous-year questions. Use official CBSE/NCERT materials for the exact syllabus and PYQs.</p>
+</section>
+<section id="tutor" class="page">
+<div class="section-head"><p class="eyebrow">ASK • UNDERSTAND • PRACTISE</p><h1>AI Study Tutor</h1><p class="muted">A free, offline study helper with structured explanations. It does not connect to a paid AI service.</p></div>
+<div class="panel">
+<label>Your question<textarea id="question" placeholder="Example: Explain viscosity in simple words..."></textarea></label>
+<div class="controls"><label>Language<select id="language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="bi">Bilingual</option></select></label><label>Level<select id="level"><option>Simple</option><option>Detailed</option><option>Exam answer</option></select></label></div>
+<button id="ask" class="primary">Explain my question</button><button id="listenAnswer" class="secondary">🔊 Listen</button>
+<div id="answer" class="answer" aria-live="polite">Your explanation will appear here.</div>
+</div>
+</section>
+<section id="fun" class="page">
+<div class="section-head"><p class="eyebrow">A LITTLE LAUGH, THEN BACK TO LEARNING</p><h1>Daily Life Comedy Break 😂</h1><p class="muted">Short, clean jokes with English and Hindi voice narration.</p></div>
+<div class="joke-card"><div class="emoji" id="jokeEmoji">⏰</div><p class="eyebrow">YOUR STUDY BREAK</p><h2 id="jokeText"></h2><p id="jokeHindi" class="hindi"></p><div class="controls"><button class="primary" id="speakJoke">🔊 Listen</button><button class="secondary" id="nextJoke">Another joke</button></div></div>
+</section>
+</main>
+<footer>SCI-MIND AI • Free learning app • Made for curious minds</footer>
+<script src="app.js"></script>
+</body></html>
