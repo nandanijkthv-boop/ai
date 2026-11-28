@@ -1,0 +1,10 @@
+{
+  "name": "SCI-MIND AI",
+  "short_name": "SCI-MIND",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fc",
+  "theme_color": "#172554",
+  "description": "Free Class 11 and 12 study companion",
+  "icons": []
+}
